@@ -19,6 +19,7 @@
 ## 파일 역할
 - `index.html` — 뼈대. `<nav>` 탭 버튼 + `#mc` 컨테이너 + CSS/JS 링크.
 - `css/style.css` — `--th-*` 테마 변수 + 전체 스타일. 색상은 하드코딩 말고 변수 사용.
+- `js/rules.js` — 분회 회칙 내용(`RULES`)과 회칙 화면. 회칙 개정 시 이 파일만 수정.
 - `js/app.js` — 전 기능. 전역 상태(`tab,cd,sel,logs,cfg`...) + 렌더 함수(`rCal/rEntry/rStats/rAnnual/rConfig`).
 
 ## 렌더링 흐름

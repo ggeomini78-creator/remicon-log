@@ -1,9 +1,10 @@
-var CACHE = 'remicon-log-v20';
+var CACHE = 'remicon-log-v21';
 var FILES = [
   './',
   './index.html',
   './css/style.css',
   './js/kcal.js',
+  './js/rules.js',
   './js/app.js'
 ];
 

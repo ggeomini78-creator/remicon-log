@@ -26,6 +26,11 @@ cfg.reminders = cfg.reminders || [];                  /* 날짜 알림 [{d:'YYYY
    문구는 운전기사가 읽을 말로 쓴다 (기술 용어 금지).
    ★ 배포할 때 sw.js 의 CACHE 와 index.html 의 ?v= 도 같이 올릴 것 — CLAUDE.md 참고 */
 var CHANGELOG=[
+  {v:'1.7.0', d:'2026-12-16', t:'분회 회칙을 앱에서 볼 수 있어요', items:[
+    '설정 맨 위 "분회 회칙 보기"를 누르면 회칙 목록이 나와요',
+    '보고 싶은 조항을 누르면 내용이 바로 펼쳐져요',
+    '인터넷이 안 되는 곳에서도 볼 수 있어요'
+  ]},
   {v:'1.6.0', d:'2026-11-23', t:'날짜별 유류 사용량을 볼 수 있어요', items:[
     '기록 화면 연료 칸에 그날 사용량이 나와요 (그날 운행 km × km당 소모량)',
     '지난 날짜를 열면 그날 사용량과 주유량을 그대로 볼 수 있어요',
@@ -1130,6 +1135,8 @@ function rConfig(){
   var cy = cd.getFullYear(), cm = cd.getMonth();
   var curMonthPrice = getUnitPrice(cy, cm);
   var h='<div class="cfg-page">'
+  +'<div class="cfg-sec">분회 회칙</div>'
+  +'<button class="backup-btn dl" onclick="rRules()">📖 분회 회칙 보기</button>'
   +'<div class="cfg-sec">테마 색상</div>'
   +'<div style="background:var(--th-bg2);border-radius:10px;padding:12px 14px;margin-bottom:12px;border:0.5px solid var(--th-border)">'
   +'<p style="font-size:15px;color:var(--th-muted);margin-bottom:12px">테마를 선택하면 앱 전체 색이 바뀌어요</p>'
