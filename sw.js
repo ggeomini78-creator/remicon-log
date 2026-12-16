@@ -1,4 +1,4 @@
-var CACHE = 'remicon-log-v21';
+var CACHE = 'remicon-log-v22';
 var FILES = [
   './',
   './index.html',
