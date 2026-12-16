@@ -842,3 +842,11 @@ body{
 .rem-past{color:var(--th-event);font-weight:700}
 .rem-rep{display:block;font-size:13px;font-weight:700;color:var(--th-event);margin-top:2px}
 .rem-reps{margin:8px 0 0}
+
+/* 분회 회칙 (설정 → 분회 회칙 보기) */
+.rule{background:var(--th-bg2);border:0.5px solid var(--th-border);border-radius:10px;margin-bottom:8px;padding:0 14px}
+.rule summary{padding:14px 0;font-size:17px;font-weight:700;color:var(--on-primary);cursor:pointer}
+.rule[open] summary{border-bottom:0.5px solid var(--th-border);margin-bottom:10px}
+.rule p{font-size:16px;line-height:1.7;color:var(--on-primary);margin:0 0 12px;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere}
+.rule-info{font-size:14px;line-height:1.6;color:var(--th-muted);margin-bottom:6px}
+.rule-back{background:none;border:none;padding:10px 12px 10px 0;font-size:17px;font-weight:700;color:var(--th-event);cursor:pointer}
