@@ -1,4 +1,4 @@
-var CACHE = 'remicon-log-v23';
+var CACHE = 'remicon-log-v25';
 var FILES = [
   './',
   './index.html',
@@ -19,7 +19,7 @@ self.addEventListener('activate', function(e) {
   e.waitUntil(
     caches.keys().then(function(keys) {
       return Promise.all(
-        keys.filter(function(k) { return k !== CACHE; })
+        keys.filter(function(k) { return k.indexOf('remicon-log-') === 0 && k !== CACHE; })
             .map(function(k) { return caches.delete(k); })
       );
     })
